@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18181b"/>
+      <stop offset="1" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.12" r="0.75">
+      <stop offset="0" stop-color="#3f3f46" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3f3f46" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e4e4e7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fundo -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+
+  <!-- P -->
+  <path fill="url(#p)" fill-rule="evenodd" d="
+    M150 402
+    L150 140
+    Q150 110 180 110
+    L270 110
+    A100 100 0 0 1 270 310
+    L222 310
+    L222 372
+    Q222 402 192 402
+    Z
+    M222 182
+    L270 182
+    A28 28 0 0 1 270 238
+    L222 238
+    Z
+  "/>
+</svg>
